@@ -24,9 +24,9 @@ const cookieParser = require('cookie-parser');
 const app = express();
 const PORT = process.env.PORT || 5000;
 
+// 'https://innovative-staffing.vercel.app',
+// 'https://innovative-staffing-v7jj.vercel.app',
 app.use(cors({
-  // 'https://innovative-staffing.vercel.app',
-  // 'https://innovative-staffing-v7jj.vercel.app',
   origin: [
     'http://localhost:5173'
   ],
